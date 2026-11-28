@@ -5,7 +5,7 @@ screen_reader_detection_done = true
 sidebar_width_percent = 19
 
 [tui.model_availability_nux]
-"gpt-6.1-sol" = 3
+"gpt-6.1-sol" = 4
 
 [hooks.state."/home/varun/.codex/hooks.json:session_start:0:0"]
 enabled = true
@@ -44,6 +44,9 @@ enabled = true
 trusted_hash = "sha256:67367d1424906a2466d515df86633a43e3f4c615de479bea4cb72265dd16b56c"
 
 [projects."/home/varun/Documents/workspace/github/shopledger-legacy-workshop"]
+trust_level = "trusted"
+
+[projects."/home/varun/Documents/workspace/github/induja-m/shopledger-legacy-workshop"]
 trust_level = "trusted"
 
 [marketplaces.openai-bundled]
