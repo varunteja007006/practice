@@ -17,7 +17,7 @@
 
 Other Topics to visit and learn
 
-🔳 object accessor [https://www.w3schools.com/js/js_object_accessors.asp]
+🔳 [JavaScript object accessors](https://www.w3schools.com/js/js_object_accessors.asp)
 
 ### Intro
 
@@ -27,7 +27,7 @@ Javascript can be run both:
 
 - Server side - Node JS
 
-Refer: https://www.geeksforgeeks.org/javascript/javascript-tutorial/
+[GeeksforGeeks JavaScript tutorial](https://www.geeksforgeeks.org/javascript/javascript-tutorial/)
 
 Fundamentals
 

@@ -1,0 +1,17 @@
+# Markdown uses markdownlint. Leave MDX formatting manual.
+*.md
+*.mdx
+
+# Generated files
+node_modules/
+dist/
+build/
+.next/
+coverage/
+out/
+package-lock.json
+pnpm-lock.yaml
+
+# Imported course examples
+/python/python-libs/opencv-course-master/
+/python/python-libs/python_devops/python_in_devops/python-for-devops-repo/

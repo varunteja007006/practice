@@ -53,3 +53,16 @@ sample code snippets and concept definitions when I need them.
 - Markdown must pass `markdownlint` (see `.markdownlint.jsonc`): no inline HTML
   (`<br />`), no bare URLs, blank lines around headings/lists/fences.
 - Don't commit secrets — `.env*` is gitignored.
+
+### Formatting
+
+Open the repo root in VS Code and install the recommended extensions. On save, markdownlint fixes spacing and other auto-fixable issues in `.md` files using `.markdownlint.jsonc`. Prettier handles supported files such as JavaScript, TypeScript, HTML, CSS, JSON, and YAML. Ruff handles Python, `gofmt` handles Go, `rustfmt` handles Rust, the C/C++ extension handles C, and Taplo handles TOML. Go and Rust formatting require their respective toolchains.
+
+Format SQL and MDX manually. The MySQL exercises include custom `DELIMITER` statements, and MDX formatting depends on its syntax version.
+
+To fix a Markdown file from the terminal, then check the repo, run:
+
+```sh
+npx markdownlint-cli2 --fix "ai/opencode/AGENTS.md"
+npx markdownlint-cli2 "**/*.md"
+```

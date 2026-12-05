@@ -27,11 +27,13 @@ The following tools are accessible:
 # Global preferences (Next.js)
 
 ## Component structure
+
 - `components/ui/` — base UI wrappers (Base UI / Radix UI primitives)
 - Atomic structure alongside: `components/atoms/`, `components/molecules/`, `components/organisms/`
 - Build dumb (presentational, no data-fetching) components as first priority; keep logic in hooks/containers.
 
 ## API structure
+
 - Always create an Axios instance (`lib/axios.ts` or similar) — supports multiple backend instances later.
 - Maintain `api/endpoints.ts` — export endpoint constants grouped per Axios instance/backend.
 - Per-feature folders under `api/<feature>/`:
@@ -59,6 +61,7 @@ docs/
 ```
 
 ## Index file (`plan.md` / `todo.md`)
+
 A markdown table with columns:
 
 | File | Description | Status |
@@ -69,6 +72,7 @@ A markdown table with columns:
 - When a plan/todo is done, move its file into `done/` and update the index path + status
 
 ## File metadata header
+
 Every plan, todo, and knowledge-base file starts with:
 
 ```markdown
