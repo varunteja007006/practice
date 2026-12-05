@@ -541,7 +541,6 @@ if (cluster.isMaster) {
 
 <https://gist.github.com/paulfranco/9f88a2879b7b7d88de5d1921aef2093b>
 
-
 # Interview Questions
 
 ## Node.js
@@ -558,10 +557,10 @@ All APIs of Node.js library are aynchronous that is non-blocking. It essentially
 **Answer:**
 Following are main benefits of using Node.js
 
-* **Aynchronous and Event Driven** - All APIs of Node.js library are aynchronous that is non-blocking. It essentially means a Node.js based server never waits for a API to return data. Server moves to next API after calling it and a notification mechanism of Events of Node.js helps server to get response from the previous API call.
-* **Very Fast** - Being built on Google Chrome's V8 JavaScript Engine, Node.js library is very fast in code execution.
-* **Single Threaded but highly Scalable** - Node.js uses a single threaded model with event looping. Event mechanism helps server to respond in a non-bloking ways and makes server highly scalable as opposed to traditional servers which create limited threads to handle requests. Node.js uses a single threaded program and same program can services much larger number of requests than traditional server like Apache HTTP Server.
-* **No Buffering** \- Node.js applications never buffer any data. These applications simply output the data in chunks.
+- **Aynchronous and Event Driven** - All APIs of Node.js library are aynchronous that is non-blocking. It essentially means a Node.js based server never waits for a API to return data. Server moves to next API after calling it and a notification mechanism of Events of Node.js helps server to get response from the previous API call.
+- **Very Fast** - Being built on Google Chrome's V8 JavaScript Engine, Node.js library is very fast in code execution.
+- **Single Threaded but highly Scalable** - Node.js uses a single threaded model with event looping. Event mechanism helps server to respond in a non-bloking ways and makes server highly scalable as opposed to traditional servers which create limited threads to handle requests. Node.js uses a single threaded program and same program can services much larger number of requests than traditional server like Apache HTTP Server.
+- **No Buffering** \- Node.js applications never buffer any data. These applications simply output the data in chunks.
 
 **Source:** _tutorialspoint.com_
 
@@ -607,11 +606,11 @@ Operation errors are not bugs, but problems with the system, like _request timeo
 **Answer:**
 The one common trait between Node.js, AJAX, and jQuery is that all of them are the advanced implementation of JavaScript. However, they serve completely different purposes.
 
-* Node.js –It is a server-side platform for developing client-server applications. For example, if we’ve to build an online employee management system, then we won’t do it using client-side JS. But the Node.js can certainly do it as it runs on a server similar to Apache, Django not in a browser.
+- Node.js –It is a server-side platform for developing client-server applications. For example, if we’ve to build an online employee management system, then we won’t do it using client-side JS. But the Node.js can certainly do it as it runs on a server similar to Apache, Django not in a browser.
 
-* AJAX (aka Asynchronous Javascript and XML) –It is a client-side scripting technique, primarily designed for rendering the contents of a page without refreshing it. There are a no. of large companies utilizing AJAX such as Facebook and Stack Overflow to display dynamic content.
+- AJAX (aka Asynchronous Javascript and XML) –It is a client-side scripting technique, primarily designed for rendering the contents of a page without refreshing it. There are a no. of large companies utilizing AJAX such as Facebook and Stack Overflow to display dynamic content.
 
-* jQuery –It is a famous JavaScript module which complements AJAX, DOM traversal, looping and so on. This library provides many useful functions to help in JavaScript development. However, it’s not mandatory to use it but as it also manages cross-browser compatibility, so can help you produce highly maintainable web applications.
+- jQuery –It is a famous JavaScript module which complements AJAX, DOM traversal, looping and so on. This library provides many useful functions to help in JavaScript development. However, it’s not mandatory to use it but as it also manages cross-browser compatibility, so can help you produce highly maintainable web applications.
 
 **Source:** _techbeamers.com_
 
@@ -640,12 +639,12 @@ request.post('http://www.example.com/action', {
 **Answer:**
 Let’s look at some of the key features of Node.js.
 
-* **Asynchronous event driven IO helps concurrent request handling –** All APIs of Node.js are asynchronous. This feature means that if a Node receives a request for some Input/Output operation, it will execute that operation in the background and continue with the processing of other requests. Thus it will not wait for the response from the previous requests.
-* **Fast in Code execution –** Node.js uses the V8 JavaScript Runtime engine, the one which is used by Google Chrome. Node has a wrapper over the JavaScript engine which makes the runtime engine much faster and hence processing of requests within Node.js also become faster.
-* **Single Threaded but Highly Scalable –** Node.js uses a single thread model for event looping. The response from these events may or may not reach the server immediately. However, this does not block other operations. Thus making Node.js highly scalable. Traditional servers create limited threads to handle requests while Node.js creates a single thread that provides service to much larger numbers of such requests.
-* **Node.js library uses JavaScript –** This is another important aspect of Node.js from the developer’s point of view. The majority of developers are already well-versed in JavaScript. Hence, development in Node.js becomes easier for a developer who knows JavaScript.
-* **There is an Active and vibrant community for the Node.js framework –** The active community always keeps the framework updated with the latest trends in the web development.
-* **No Buffering –** Node.js applications never buffer any data. They simply output the data in chunks.
+- **Asynchronous event driven IO helps concurrent request handling –** All APIs of Node.js are asynchronous. This feature means that if a Node receives a request for some Input/Output operation, it will execute that operation in the background and continue with the processing of other requests. Thus it will not wait for the response from the previous requests.
+- **Fast in Code execution –** Node.js uses the V8 JavaScript Runtime engine, the one which is used by Google Chrome. Node has a wrapper over the JavaScript engine which makes the runtime engine much faster and hence processing of requests within Node.js also become faster.
+- **Single Threaded but Highly Scalable –** Node.js uses a single thread model for event looping. The response from these events may or may not reach the server immediately. However, this does not block other operations. Thus making Node.js highly scalable. Traditional servers create limited threads to handle requests while Node.js creates a single thread that provides service to much larger numbers of such requests.
+- **Node.js library uses JavaScript –** This is another important aspect of Node.js from the developer’s point of view. The majority of developers are already well-versed in JavaScript. Hence, development in Node.js becomes easier for a developer who knows JavaScript.
+- **There is an Active and vibrant community for the Node.js framework –** The active community always keeps the framework updated with the latest trends in the web development.
+- **No Buffering –** Node.js applications never buffer any data. They simply output the data in chunks.
 
 **Source:** _techbeamers.com_
 
@@ -690,9 +689,9 @@ Yes. _Child process module_ enables us to access operating system functionaries 
 
 Child process module has following three major ways to create child processes –
 
-* spawn  - child_process.spawn launches a new process with a given command.
-* exec  - child_process.exec method runs a command in a shell/console and buffers the output.
-* fork - The child_process.fork method is a special case of the spawn() to create child processes.
+- spawn  - child_process.spawn launches a new process with a given command.
+- exec  - child_process.exec method runs a command in a shell/console and buffers the output.
+- fork - The child_process.fork method is a special case of the spawn() to create child processes.
 
 **Source:** _codeforgeek.com_
 
@@ -714,11 +713,11 @@ We can take advantage of File System `watch()` function which watches the change
 
 **Answer:**
 
-* EventEmitter
-* Stream
-* FS
-* Net
-* Global Objects
+- EventEmitter
+- Stream
+- FS
+- Net
+- Global Objects
 
 **Source:** _github.com/jimuyouyou_
 
@@ -729,9 +728,9 @@ The V8 library provides Node.js with a JavaScript engine (a program that convert
 
 The Chrome V8 engine :
 
-* The V8 engine is written in C++ and used in Chrome and Nodejs.
-* It implements ECMAScript as specified in ECMA-262.
-* The V8 engine can run standalone we can embed it with our own C++ program.
+- The V8 engine is written in C++ and used in Chrome and Nodejs.
+- It implements ECMAScript as specified in ECMA-262.
+- The V8 engine can run standalone we can embed it with our own C++ program.
 
 **Source:** _nodejs.org_
 
@@ -786,10 +785,10 @@ C:\Work\Node>node --use-strict main.js
 **Answer:**
 **REPL** stands for Read Eval Print Loop and it represents a computer environment like a window console or unix/linux shell where a command is entered and system responds with an output. Node.js or Node comes bundled with a REPL environment. It performs the following desired tasks.
 
-* **Read** \- Reads user's input, parse the input into JavaScript data-structure and stores in memory.
-* **Eval** \- Takes and evaluates the data structure
-* **Print** \- Prints the result
-* **Loop** \- Loops the above command until user press ctrl-c twice.
+- **Read** \- Reads user's input, parse the input into JavaScript data-structure and stores in memory.
+- **Eval** \- Takes and evaluates the data structure
+- **Print** \- Prints the result
+- **Loop** \- Loops the above command until user press ctrl-c twice.
 
 **Source:** _tutorialspoint.com_
 
@@ -866,10 +865,10 @@ Every method in `fs` module has synchronous as well as asynchronous form. Asynch
 **Answer:**
 Streams are objects that let you read data from a source or write data to a destination in continuous fashion. In Node.js, there are four types of streams.
 
-* **Readable** \- Stream which is used for read operation.
-* **Writable** \- Stream which is used for write operation.
-* **Duplex** \- Stream which can be used for both read and write operation.
-* **Transform** \- A type of duplex stream where the output is computed based on input.
+- **Readable** \- Stream which is used for read operation.
+- **Writable** \- Stream which is used for write operation.
+- **Duplex** \- Stream which can be used for both read and write operation.
+- **Transform** \- A type of duplex stream where the output is computed based on input.
 
 **Source:** _tutorialspoint.com_
 
@@ -892,9 +891,9 @@ The `setTimeout(cb, ms)` global function is used to run callback `cb` after at l
 **Answer:**
 To do so you have more options:
 
-* **modularization**: break callbacks into independent functions
-* use _Promises_
-* use `yield` with _Generators_ and/or _Promises_
+- **modularization**: break callbacks into independent functions
+- use _Promises_
+- use `yield` with _Generators_ and/or _Promises_
 
 **Source:** _tutorialspoint.com_
 
@@ -999,10 +998,10 @@ Domains provide a way to handle multiple different I/O operations as a single gr
 
 There is four fundamental type of streams:
 
-* Readable.
-* Writeable.
-* Duplex.
-* Transform.
+- Readable.
+- Writeable.
+- Duplex.
+- Transform.
 
 Readable streams as the name suggest used in reading a large chunk of data from a source. Writable streams are used in writing a large chunk of data to the destination.
 
@@ -1015,9 +1014,9 @@ Duplex streams are both readable and writable ( Eg socket). Transform stream is 
 **Answer:**
 These objects are available in all modules:
 
-* **process** - The process object is a global that provides information about, and control over, the current Node.js process.
-* **console** - Used to print to stdout and stderr.
-* **buffer** - Used to handle binary data.
+- **process** - The process object is a global that provides information about, and control over, the current Node.js process.
+- **console** - Used to print to stdout and stderr.
+- **buffer** - Used to handle binary data.
 
 **Source:** _github.com/jimuyouyou_
 
@@ -1033,10 +1032,10 @@ These objects are available in all modules:
 **Answer:**
 Each type of Stream is an **EventEmitter** instance and throws several events at different instance of times. For example, some of the commonly used events are:
 
-* **data** \- This event is fired when there is data is available to read.
-* **end** \- This event is fired when there is no more data to read.
-* **error** \- This event is fired when there is any error receiving or writing data.
-* **finish** \- This event is fired when all data has been flushed to underlying system
+- **data** \- This event is fired when there is data is available to read.
+- **end** \- This event is fired when there is no more data to read.
+- **error** \- This event is fired when there is any error receiving or writing data.
+- **finish** \- This event is fired when all data has been flushed to underlying system
 
 **Source:** _tutorialspoint.com_
 
@@ -1059,10 +1058,10 @@ Run the application on any port above 1024, then put a reverse proxy like [nginx
 **Answer:**
 You have plenty of options to do so:
 
-* [JSLint](http://jslint.com/) by Douglas Crockford
-* [JSHint](http://jshint.com/)
-* [ESLint](http://eslint.org/)
-* [JSCS](http://jscs.info/)
+- [JSLint](http://jslint.com/) by Douglas Crockford
+- [JSHint](http://jshint.com/)
+- [ESLint](http://eslint.org/)
+- [JSCS](http://jscs.info/)
 
 These tools are really helpful when developing code in teams, to enforce a given style guide and to catch common errors using static analysis.
 
@@ -1158,12 +1157,12 @@ node --inspect server.js
 
 Some other options for debugging are:
 
-* [Joyent's Guide](http://www.joyent.com/developers/node/debug)
-* [Debugger](https://nodejs.org/api/debugger.html)
-* [Node Inspector](https://github.com/node-inspector/node-inspector)
-* [Visual Studio Code](https://code.visualstudio.com/docs/runtimes/nodejs#_debugging-your-node-application)
-* [Cloud9](https://docs.c9.io/running_and_debugging_code.html)
-* [Brackets](https://github.com/adobe-research/theseus)
+- [Joyent's Guide](http://www.joyent.com/developers/node/debug)
+- [Debugger](https://nodejs.org/api/debugger.html)
+- [Node Inspector](https://github.com/node-inspector/node-inspector)
+- [Visual Studio Code](https://code.visualstudio.com/docs/runtimes/nodejs#_debugging-your-node-application)
+- [Cloud9](https://docs.c9.io/running_and_debugging_code.html)
+- [Brackets](https://github.com/adobe-research/theseus)
 
 **Source:** _stackoverflow.com_
 
@@ -1268,10 +1267,10 @@ It can be used to safely execute a piece of code contained in a string or file. 
 **Answer:**
 Each type of Stream is an **EventEmitter** instance and throws several events at different instance of times. For example, some of the commonly used events are:
 
-* **data** \- This event is fired when there is data is available to read.
-* **end** \- This event is fired when there is no more data to read.
-* **error** \- This event is fired when there is any error receiving or writing data.
-* **finish** \- This event is fired when all data has been flushed to underlying system
+- **data** \- This event is fired when there is data is available to read.
+- **end** \- This event is fired when there is no more data to read.
+- **error** \- This event is fired when there is any error receiving or writing data.
+- **finish** \- This event is fired when all data has been flushed to underlying system
 
 **Source:** _tutorialspoint.com_
 
@@ -1294,10 +1293,10 @@ Run the application on any port above 1024, then put a reverse proxy like [nginx
 **Answer:**
 You have plenty of options to do so:
 
-* [JSLint](http://jslint.com/) by Douglas Crockford
-* [JSHint](http://jshint.com/)
-* [ESLint](http://eslint.org/)
-* [JSCS](http://jscs.info/)
+- [JSLint](http://jslint.com/) by Douglas Crockford
+- [JSHint](http://jshint.com/)
+- [ESLint](http://eslint.org/)
+- [JSCS](http://jscs.info/)
 
 These tools are really helpful when developing code in teams, to enforce a given style guide and to catch common errors using static analysis.
 
@@ -1380,10 +1379,10 @@ We can gracefully shutdown Node.js server by using the generic signal called SIG
 **Answer:**
 The Timers module in Node.js contains functions that execute code after a set period of time.
 
-* **setTimeout/clearTimeout** - can be used to schedule code execution after a designated amount of milliseconds
-* **setInterval/clearInterval** - can be used to execute a block of code multiple times
-* **setImmediate/clearImmediate** - will execute code at the end of the current event loop cycle
-* **process.nextTick** - used to schedule a callback function to be invoked in the next iteration of the Event Loop
+- **setTimeout/clearTimeout** - can be used to schedule code execution after a designated amount of milliseconds
+- **setInterval/clearInterval** - can be used to execute a block of code multiple times
+- **setImmediate/clearImmediate** - will execute code at the end of the current event loop cycle
+- **process.nextTick** - used to schedule a callback function to be invoked in the next iteration of the Event Loop
 
 ```js
 function cb(){
@@ -1433,9 +1432,9 @@ LTS versions of Node.js are supported for at least 18 months and are indicated b
 **Answer:**
 A perfect and flawless configuration setup should ensure:
 
-* keys can be read from file AND from environment variable
-* secrets are kept outside committed code
-* config is hierarchical for easier findability
+- keys can be read from file AND from environment variable
+- secrets are kept outside committed code
+- config is hierarchical for easier findability
 
 Consider the following config file:
 
@@ -1503,10 +1502,10 @@ async function check(req, res) {
 
 **Answer:**
 
-* **dependencies** - Dependencies that your project needs to run, like a library that provides functions that you call from your code. They are installed transitively (if A depends on B depends on C, npm install on A will install B and C).
+- **dependencies** - Dependencies that your project needs to run, like a library that provides functions that you call from your code. They are installed transitively (if A depends on B depends on C, npm install on A will install B and C).
 
-* **devDependencies** - Dependencies you only need during development or releasing, like compilers that take your code and compile it into javascript, test frameworks or documentation generators. They are not installed transitively (if A depends on B dev-depends on C, npm install on A will install B only).
-* **peerDependencies** - Dependencies that your project hooks into, or modifies, in the parent project, usually a plugin for some other library or tool. It is just intended to be a check, making sure that the parent project (project that will depend on your project) has a dependency on the project you hook into. So if you make a plugin C that adds functionality to library B, then someone making a project A will need to have a dependency on B if they have a dependency on C. They are not installed (unless npm < 3), they are only checked for.
+- **devDependencies** - Dependencies you only need during development or releasing, like compilers that take your code and compile it into javascript, test frameworks or documentation generators. They are not installed transitively (if A depends on B dev-depends on C, npm install on A will install B only).
+- **peerDependencies** - Dependencies that your project hooks into, or modifies, in the parent project, usually a plugin for some other library or tool. It is just intended to be a check, making sure that the parent project (project that will depend on your project) has a dependency on the project you hook into. So if you make a plugin C that adds functionality to library B, then someone making a project A will need to have a dependency on B if they have a dependency on C. They are not installed (unless npm < 3), they are only checked for.
 
 **Source:** _stackoverflow.com_
 
@@ -1574,10 +1573,10 @@ With the release of Node.js 8, the long awaited async functions have landed in N
 
 Async/Await is:
 
-* The newest way to write asynchronous code in JavaScript.
-* It is non blocking (just like promises and callbacks).
-* Async/Await was created to simplify the process of working with and writing chained promises.
-* Async functions return a Promise. If the function throws an error, the Promise will be rejected. If the function returns a value, the Promise will be resolved.
+- The newest way to write asynchronous code in JavaScript.
+- It is non blocking (just like promises and callbacks).
+- Async/Await was created to simplify the process of working with and writing chained promises.
+- Async functions return a Promise. If the function throws an error, the Promise will be rejected. If the function returns a value, the Promise will be resolved.
 
 **Async functions** can make use of the `await` expression. This will pause the async function and wait for the _Promise_ to resolve prior to moving on.
 
@@ -1617,8 +1616,8 @@ Yes. Microsoft Chakra is another JavaScript engine which can be used with Node.j
 **Answer:**
 We can scale Node application in following ways:
 
-* cloning using _Cluster_ module.
-* decomposing the application into smaller services – i.e micro services.
+- cloning using _Cluster_ module.
+- decomposing the application into smaller services – i.e micro services.
 
 **Source:** _codeforgeek.com_
 
@@ -1656,7 +1655,7 @@ At the same time, there is an Event Loop which iterates over the items in the Ev
 **Answer:**
 Error handling in an asynchronous language works in a unique way and presents many challenges, some unexpected. There are four main error handling patterns in node:
 
-* **Error return value** - doesn't work asynchronously
+- **Error return value** - doesn't work asynchronously
 
 ```js
 var validateObject = function (obj) {
@@ -1666,7 +1665,7 @@ var validateObject = function (obj) {
 };
 ```
 
-* **Error throwing** - well-establish pattern, in which a function does its thing and if an error situation arises, it simply bails out throwing an error. Can leave you in an unstable state. It requires extra work to catch them. Also wrapping the async calls in try/catch won't help because the errors happen asynchronously. To fix this, we need _domains_. Domains provide an asynchronous try...catch.
+- **Error throwing** - well-establish pattern, in which a function does its thing and if an error situation arises, it simply bails out throwing an error. Can leave you in an unstable state. It requires extra work to catch them. Also wrapping the async calls in try/catch won't help because the errors happen asynchronously. To fix this, we need _domains_. Domains provide an asynchronous try...catch.
 
 ```js
 var validateObject = function (obj) {
@@ -1683,7 +1682,7 @@ catch (err) {
 }
 ```
 
-* **Error callback** - returning an error via a callback is the most common error handling pattern in Node.js. Handling error callbacks can become a mess (callback hell or the pyramid of doom).
+- **Error callback** - returning an error via a callback is the most common error handling pattern in Node.js. Handling error callbacks can become a mess (callback hell or the pyramid of doom).
 
 ```js
 var validateObject = function (obj, callback) {
@@ -1698,7 +1697,7 @@ validateObject('123', function (err) {
 });
 ```
 
-* **Error emitting** - when emitting errors, the errors are broadcast to any interested subscribers and handled within the same process tick, in the order subscribed.
+- **Error emitting** - when emitting errors, the errors are broadcast to any interested subscribers and handled within the same process tick, in the order subscribed.
 
 ```js
 var Events = require('events');
@@ -1717,7 +1716,7 @@ emitter.on('error', function (err) {
 validateObject('123');
 ```
 
-* **Promises** for async error handling
+- **Promises** for async error handling
 
 ```js
 doWork()
@@ -1728,7 +1727,7 @@ doWork()
 .then(verify);
 ```
 
-* **Try...catch with async/await** - ES7 Async/await allows us as developers to write asynchronous JS code that look synchronous.
+- **Try...catch with async/await** - ES7 Async/await allows us as developers to write asynchronous JS code that look synchronous.
 
 ```js
 async function f() {
@@ -1743,7 +1742,7 @@ async function f() {
 f();
 ```
 
-* **Await-to-js lib** - async/await without try-catch blocks in Javascript
+- **Await-to-js lib** - async/await without try-catch blocks in Javascript
 
 ```js
 import to from 'await-to-js';
@@ -1897,9 +1896,9 @@ Accessing types and properties effectively makes a first big challenge for V8. I
 **Answer:**
 V8 has two compilers:
 
-* A **“Full” Compiler** that can generate good code for any JavaScript: good but not great JIT code. The goal of this compiler is to generate code quickly. To achieve its goal, it doesn’t do any type analysis and doesn’t know anything about types. Instead, it uses an Inline Caches or “IC” strategy to refine knowledge about types while the program runs. IC is very efficient and brings about 20 times speed improvment.
+- A **“Full” Compiler** that can generate good code for any JavaScript: good but not great JIT code. The goal of this compiler is to generate code quickly. To achieve its goal, it doesn’t do any type analysis and doesn’t know anything about types. Instead, it uses an Inline Caches or “IC” strategy to refine knowledge about types while the program runs. IC is very efficient and brings about 20 times speed improvment.
 
-* An **Optimizing Compiler** that produces great code for most of the JavaScript language. It comes later and re-compiles hot functions. The optimizing compiler takes types from the Inline Cache and make decisions about how to optimize the code better. However, some language features are not supported yet like try/catch blocks for instance. (The workaround for try/catch blocks is to write the “non stable” code in a function and call the function in the try block)
+- An **Optimizing Compiler** that produces great code for most of the JavaScript language. It comes later and re-compiles hot functions. The optimizing compiler takes types from the Inline Cache and make decisions about how to optimize the code better. However, some language features are not supported yet like try/catch blocks for instance. (The workaround for try/catch blocks is to write the “non stable” code in a function and call the function in the try block)
 
 V8 also supports **de-optimization**: the optimizing compiler makes optimistic assumptions from the Inline Cache about the different types, de-optimization comes if these assumptions are invalid. For example, if a hidden class generated was not the one expected, V8 throws away the optimized code and comes back to the Full Compiler to get types again from the Inline Cache. This process is slow and should be avoided by trying to not change functions after they are optimized.
 
@@ -1915,12 +1914,12 @@ Whenever possible, libuv will use those asynchronous interfaces, avoiding usage 
 
 The event loop as a process is a set of phases with specific tasks that are processed in a round-robin manner. Each phase has a FIFO queue of callbacks to execute. While each phase is special in its own way, generally, when the event loop enters a given phase, it will perform any operations specific to that phase, then execute callbacks in that phase's queue until the queue has been exhausted or the maximum number of callbacks has executed. When the queue has been exhausted or the callback limit is reached, the event loop will move to the next phase, and so on.
 
-* **timers**: this phase executes callbacks scheduled by `setTimeout()` and `setInterval()`.
-* **pending callbacks**: executes I/O callbacks deferred to the next loop iteration.
-* **idle, prepare**: only used internally.
-* **poll**: retrieve new I/O events; execute I/O related callbacks (almost all with the exception of close callbacks, the ones scheduled by timers, and `setImmediate()`); node will block here when appropriate.
-* **check**: `setImmediate()` callbacks are invoked here.
-* **close callbacks**: some close callbacks, e.g. `socket.on('close', ...)`.
+- **timers**: this phase executes callbacks scheduled by `setTimeout()` and `setInterval()`.
+- **pending callbacks**: executes I/O callbacks deferred to the next loop iteration.
+- **idle, prepare**: only used internally.
+- **poll**: retrieve new I/O events; execute I/O related callbacks (almost all with the exception of close callbacks, the ones scheduled by timers, and `setImmediate()`); node will block here when appropriate.
+- **check**: `setImmediate()` callbacks are invoked here.
+- **close callbacks**: some close callbacks, e.g. `socket.on('close', ...)`.
 
 ![Node.js event loop diagram](https://cdn-images-1.medium.com/max/800/1*ROxiavz7LeRpIfcgRDE7CA.png)
 
@@ -1931,9 +1930,9 @@ The event loop as a process is a set of phases with specific tasks that are proc
 **Answer:**
 The cluster module performs fork from your server (at that moment it is already an OS process), thus creating several slave processes. The cluster module supports two methods of distributing incoming connections.
 
-* The first one (and the default one on all platforms except Windows), is the round-robin approach, where the master process listens on a port, accepts new connections and distributes them across the workers in a round-robin fashion, with some built-in smarts to avoid overloading a worker process.
+- The first one (and the default one on all platforms except Windows), is the round-robin approach, where the master process listens on a port, accepts new connections and distributes them across the workers in a round-robin fashion, with some built-in smarts to avoid overloading a worker process.
 
-* The second approach is where the master process creates the listen socket and sends it to interested workers. The workers then accept incoming connections directly.
+- The second approach is where the master process creates the listen socket and sends it to interested workers. The workers then accept incoming connections directly.
 
 The difference between a cluster module and a load balancer is that instead of distributing load between processes, the balancer distributes requests.
 
@@ -1944,9 +1943,9 @@ The difference between a cluster module and a load balancer is that instead of d
 **Answer:**
 A template is a blueprint for JavaScript functions and objects. You can use a template to wrap C++ functions and data structures within JavaScript objects. V8 has two types of templates: Function Templates and Object Templates.
 
-* **Function Template** is the blueprint for a single function. You create a JavaScript instance of template by calling the template’s GetFunction method from within the context in which you wish to instantiate the JavaScript function. You can also associate a C++ callback with a function template which is called when the JavaScript function instance is invoked.
+- **Function Template** is the blueprint for a single function. You create a JavaScript instance of template by calling the template’s GetFunction method from within the context in which you wish to instantiate the JavaScript function. You can also associate a C++ callback with a function template which is called when the JavaScript function instance is invoked.
 
-* **Object Template** is used to configure objects created with function template as their constructor. You can associate two types of C++ callbacks with object templates: accessor callback and interceptor callback. Accessor callback is invoked when a specific object property is accessed by a script. Interceptor callback is invoked when any object property is accessed by a script. In a nutshell, you can wrap C++ objects\structures within JavaScript objects.
+- **Object Template** is used to configure objects created with function template as their constructor. You can associate two types of C++ callbacks with object templates: accessor callback and interceptor callback. Accessor callback is invoked when a specific object property is accessed by a script. Interceptor callback is invoked when any object property is accessed by a script. In a nutshell, you can wrap C++ objects\structures within JavaScript objects.
 
 **Source:** _blog.ghaiklor.com_
 
