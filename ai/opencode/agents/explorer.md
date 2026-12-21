@@ -1,7 +1,6 @@
 ---
 description: Gathers codebase, project, and reference context without making changes
 mode: subagent
-model: vercel/zai/glm-5.3-flash
 permissions:
   - action: edit
     resource: "*"
