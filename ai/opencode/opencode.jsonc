@@ -20,11 +20,11 @@
           "resource": "explorer",
           "effect": "allow",
         },
-        // {
-        //   "action": "subagent",
-        //   "resource": "subworker",
-        //   "effect": "allow"
-        // },
+        {
+          "action": "subagent",
+          "resource": "subworker",
+          "effect": "allow",
+        },
         {
           "action": "subagent",
           "resource": "validator",
