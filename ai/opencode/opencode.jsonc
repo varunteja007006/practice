@@ -37,4 +37,11 @@
     "~/.config/opencode/instructions/build-workflow.md",
     "~/.config/opencode/platform/instructions.md"
   ],
+  "provider": {
+    "vercel": {
+      "options": {
+        "apiKey": "{env:VERCEL_API_KEY}",
+      }
+    }
+  },
 }
