@@ -28,3 +28,6 @@ target/
 *.log
 .DS_Store
 Thumbs.db
+ai/skills/sms-cleanup/references/adb-sms-cheatsheet.md
+ai/skills/t3-fleet/SKILL.md
+ai/skills/sms-cleanup/SKILL.md
