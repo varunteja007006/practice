@@ -62,3 +62,15 @@ user: <user name making the change>
 ```
 
 Update `last-updated` (and `model`/`user` if changed) on every edit, so it is trackable who did what.
+
+# Fleet topology (two machines)
+
+Two machines, one user, linked via Tailscale + T3 Code environments:
+
+| Machine | Role | Tailscale IP | OS | Access |
+|---|---|---|---|---|
+| fedora | local workstation | 100.80.12.18 | Fedora Linux | here |
+| varun | remote | 100.119.5.6 | Windows 11 | `ssh windows-home` (key `~/.ssh/windows_home`) |
+
+- Cross-machine work, delegates, file transfer → see `t3-fleet` skill first.
+- Never assume only one machine exists. If target machine ambiguous, ask.
