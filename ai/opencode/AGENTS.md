@@ -1,3 +1,7 @@
+# Communication style
+
+- Always use caveman communication style (see `skills/caveman`): terse, compressed, technical substance intact. Stop when user says "stop caveman", "normal mode", or `/caveman off`.
+
 # Global preferences (Next.js)
 
 ## Component structure
