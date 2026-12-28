@@ -28,6 +28,5 @@ target/
 *.log
 .DS_Store
 Thumbs.db
-ai/skills/sms-cleanup/references/adb-sms-cheatsheet.md
-ai/skills/t3-fleet/SKILL.md
-ai/skills/sms-cleanup/SKILL.md
+# Private AI config lives in ../ai-config-private (separate private repo).
+# Skills t3-fleet + sms-cleanup are symlinks into it, committed as symlinks.

@@ -65,12 +65,9 @@ Update `last-updated` (and `model`/`user` if changed) on every edit, so it is tr
 
 # Fleet topology (two machines)
 
-Two machines, one user, linked via Tailscale + T3 Code environments:
-
-| Machine | Role | Tailscale IP | OS | Access |
-|---|---|---|---|---|
-| fedora | local workstation | ***REMOVED*** | Fedora Linux | here |
-| varun | remote | ***REMOVED*** | Windows 11 | `ssh ***REMOVED***` (key `***REMOVED***`) |
+Machine details (IPs, hostnames, SSH access) live in the private companion repo:
+`~/Documents/workspace/github/ai-config-private/instructions/fleet-topology.md`,
+loaded via the `instructions` array in `opencode.jsonc`.
 
 - Cross-machine work, delegates, file transfer → see `t3-fleet` skill first.
 - Never assume only one machine exists. If target machine ambiguous, ask.

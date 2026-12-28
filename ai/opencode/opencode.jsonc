@@ -35,7 +35,8 @@
   },
   "instructions": [
     "~/.config/opencode/instructions/build-workflow.md",
-    "~/.config/opencode/platform/instructions.md"
+    "~/.config/opencode/platform/instructions.md",
+    "~/Documents/workspace/github/ai-config-private/instructions/fleet-topology.md"
   ],
   "provider": {
     "vercel": {
