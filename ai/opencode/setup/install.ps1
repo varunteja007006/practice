@@ -43,7 +43,7 @@ foreach ($link in $pending) {
 # junction per skill, each pointing at the final physical directory.
 $skillsConfig = Join-Path $config 'skills'
 $skillsSource = Join-Path (Split-Path -Parent $root) 'skills'
-$privateSkills = Join-Path (Split-Path -Parent (Split-Path -Parent $root)) 'ai-config-private\skills'
+$privateSkills = Join-Path (Split-Path -Parent (Split-Path -Parent (Split-Path -Parent $root))) 'ai-config-private\skills'
 Remove-Link $skillsConfig
 New-Item -ItemType Directory -Path $skillsConfig -Force | Out-Null
 
