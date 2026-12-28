@@ -3,13 +3,27 @@ $root = Split-Path -Parent $PSScriptRoot
 $config = Join-Path $HOME '.config\opencode'
 New-Item -ItemType Directory -Path $config -Force | Out-Null
 
-function Remove-Link([string]$Path) {
+function Remove-Tree([string]$Path) {
     # Removes a junction/symlink reparse point without touching its target;
-    # falls back to a recursive delete for our generated skills farm directory.
-    cmd /c rmdir "$Path" 2>$null
-    if (Test-Path -LiteralPath $Path) {
-        [System.IO.Directory]::Delete($Path, $true)
+    # otherwise removes the tree explicitly, never recursing through reparse points.
+    if (-not (Test-Path -LiteralPath $Path)) { return }
+    if (Get-Item -LiteralPath $Path -Force | Where-Object LinkType) {
+        cmd /c rmdir "$Path" 2>$null
+        if (Test-Path -LiteralPath $Path) {
+            [System.IO.Directory]::Delete($Path, $false)
+        }
+        return
     }
+    foreach ($child in Get-ChildItem -LiteralPath $Path -Force) {
+        if ($child.LinkType) {
+            cmd /c rmdir "$($child.FullName)" 2>$null
+        } elseif ($child.PSIsContainer) {
+            Remove-Tree $child.FullName
+        } else {
+            Remove-Item -LiteralPath $child.FullName -Force
+        }
+    }
+    [System.IO.Directory]::Delete($Path, $false)
 }
 
 $links = [ordered]@{
@@ -45,7 +59,7 @@ foreach ($link in $pending) {
 $skillsConfig = Join-Path $config 'skills'
 $skillsSource = Join-Path (Split-Path -Parent $root) 'skills'
 $privateSkills = Join-Path (Split-Path -Parent (Split-Path -Parent (Split-Path -Parent $root))) 'ai-config-private\skills'
-Remove-Link $skillsConfig
+Remove-Tree $skillsConfig
 New-Item -ItemType Directory -Path $skillsConfig -Force | Out-Null
 
 # Public skills: real directories in Practice/ai/skills.
