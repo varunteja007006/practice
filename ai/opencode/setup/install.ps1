@@ -4,10 +4,11 @@ $config = Join-Path $HOME '.config\opencode'
 New-Item -ItemType Directory -Path $config -Force | Out-Null
 
 function Remove-Link([string]$Path) {
-    # Removes a junction/symlink reparse point without touching its target.
+    # Removes a junction/symlink reparse point without touching its target;
+    # falls back to a recursive delete for our generated skills farm directory.
     cmd /c rmdir "$Path" 2>$null
     if (Test-Path -LiteralPath $Path) {
-        [System.IO.Directory]::Delete($Path, $false)
+        [System.IO.Directory]::Delete($Path, $true)
     }
 }
 
