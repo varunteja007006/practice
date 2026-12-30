@@ -11,6 +11,7 @@
     "full-access": {
       "description": "General-purpose subagent with full access: edits files, runs any shell command, uses web tools and skills, and can launch other subagents",
       "mode": "subagent",
+      "disabled": true,
       "permissions": [
         {
           "action": "*",
