@@ -8,8 +8,24 @@
     },
   },
   "agents": {
+    "full-access": {
+      "description": "General-purpose subagent with full access: edits files, runs any shell command, uses web tools and skills, and can launch other subagents",
+      "mode": "subagent",
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "allow",
+        },
+      ],
+    },
     "build": {
       "permissions": [
+        {
+          "action": "subagent",
+          "resource": "full-access",
+          "effect": "allow",
+        },
         {
           "action": "subagent",
           "resource": "commit-push",
